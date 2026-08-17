@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+runs/
+.venv/
+venv/
+
+# heavy/downloaded artifacts (not pushed to GitHub)
+snapshots/
+external_data/
+collect_dataset.log
+yolov8n.pt
+*.pt
+*.onnx
+
+# rejected images
+data_collection/_rejected/
+
+data/*.zip

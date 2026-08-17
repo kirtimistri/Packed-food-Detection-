@@ -1,0 +1,16 @@
+# Classes: hands holding packed food / food trays held in hand.
+# The order here MUST match the order used in your labeling tool (e.g. Roboflow).
+# - hand_holding_packed_food : ONE box covering hand + packed food together
+# - hand_holding_food_tray   : ONE box covering hand + tray together (filled or not)
+# - packed_food              : each individual packed food item (label every item so
+#                              predict.py can count how many sit on a held tray)
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: hand_holding_packed_food
+  1: hand_holding_food_tray
+  2: packed_food
